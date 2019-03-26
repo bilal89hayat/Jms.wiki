@@ -15,17 +15,15 @@ Provides assurance that message will be delivered once and only once and won't g
 
 1. Point to Point
 2. Subscriber/Publisher
------------------------
-**Point To Point**
 
 -----------------------
 **Jms Components**
 
-1. Jms Providers
-2. Jms Clients
-3. Jms Producer/Publisher
-4. Jms Consumer/Subscriber
-5. Jms Application
+1. Jms Providers            --- Broker or Agent(like postoffice)
+2. Jms Clients              --- Sender and Receiver
+3. Jms Producer/Publisher   --- These r also jms clients(Senders)
+4. Jms Consumer/Subscriber  --- These r also jms clients(Receivers)
+5. Jms Application          --- Combination of sender and receiver and provider.
 
 
 

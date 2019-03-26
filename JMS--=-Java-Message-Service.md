@@ -8,7 +8,7 @@ Java Message Service is an Api that is provides specification for message exchan
 Sender and Receiver need not be present at same time.
 
 2. **_Reliable_** 
-Provides assurance that message will be delivered once and only once.
+Provides assurance that message will be delivered once and only once and won't get lost.
 -----------------------
 
 **Messaging Domains**
@@ -18,7 +18,8 @@ Provides assurance that message will be delivered once and only once.
 -----------------------
 **Point To Point**
 
-
+-----------------------
+**Jms Components**
 
 
 

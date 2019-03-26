@@ -21,6 +21,11 @@ Provides assurance that message will be delivered once and only once and won't g
 -----------------------
 **Jms Components**
 
+1. Jms Providers
+2. Jms Clients
+3. Jms Producer/Publisher
+4. Jms Consumer/Subscriber
+5. Jms Application
 
 
 

@@ -4,10 +4,10 @@ Java Message Service is an Api that is provides specification for message exchan
 
 **Benefits**
 
-1. _Asynchronous and Loosely Coupled_
+1. **_Asynchronous and Loosely Coupled_**
 Sender and Receiver need not be present at same time.
 
-2. _Reliable_ 
+2. **_Reliable_** 
 Provides assurance that message will be delivered once and only once.
 -----------------------
 

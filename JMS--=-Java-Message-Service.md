@@ -23,7 +23,7 @@ Provides assurance that message will be delivered once and only once and won't g
 2. Jms Clients              --- Sender and Receiver
 3. Jms Producer/Publisher   --- These r also jms clients(Senders)
 4. Jms Consumer/Subscriber  --- These r also jms clients(Receivers)
-5. Jms Application          --- Combination of sender and receiver and provider.
+5. Jms Application          --- Combination of sender, receiver and provider.
 
 
 

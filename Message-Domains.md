@@ -24,6 +24,6 @@ _**The receiver always acknowledges the message received.**_
 
 Copy of a single message will be published to every subscriber, and Topic is being used here instead of queue. 
 
-No Acknowledgement.
+**No Acknowledgement.**
 
 
